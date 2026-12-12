@@ -65,7 +65,7 @@ Sizes marked ≈ are measured from the copper, because those boards had no final
 
 **[Full write-up →](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb)**
 
-<img src="boards/portable-media-player-fm-radio/layout_all.png" alt="Portable Media Player all layers" width="100%"/>
+<img src="boards/portable-media-player-fm-radio/screenshot_all.png" alt="Portable Media Player all layers" width="100%"/>
 
 6-layer, parts on both sides (155 top / 129 bottom), a fine-pitch BGA in the middle. **6 layers · 109 × 60 mm · 284 parts · 623 vias · traces 5.9–19.7 mil.**
 
@@ -82,7 +82,7 @@ Sizes marked ≈ are measured from the copper, because those boards had no final
 
 **[Full write-up →](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb)**
 
-<img src="boards/pulse-acquisition-controller-4-layer/layout_all.png" alt="Pulse Acquisition Controller (4L) all layers" width="100%"/>
+<img src="boards/pulse-acquisition-controller-4-layer/screenshot_all.png" alt="Pulse Acquisition Controller (4L) all layers" width="100%"/>
 
 4-layer version of a large mixed-signal board; wide power pours up to 118 mil. **4 layers · 245 × 185 mm · 323 parts · 336 vias · traces 3.9–118.1 mil.**
 
@@ -116,7 +116,7 @@ The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2
 
 **[Full write-up →](https://github.com/Prateek-elec/4ch-precision-adc-daq-pcb)**
 
-<img src="boards/4ch-precision-adc-daq/layout_all.png" alt="4-Channel Precision ADC all layers" width="100%"/>
+<img src="boards/4ch-precision-adc-daq/screenshot_all.png" alt="4-Channel Precision ADC all layers" width="100%"/>
 
 2-layer board with five copper-pour regions and power traces up to 78.7 mil. **2 layers · 105 × 116 mm · 192 parts · 351 vias · traces 7.9–78.7 mil.**
 
@@ -133,7 +133,7 @@ The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2
 
 **[Full write-up →](https://github.com/Prateek-elec/enclosure-climate-controller-pcb)**
 
-<img src="boards/enclosure-climate-controller/layout_all.png" alt="Enclosure Controller all layers" width="100%"/>
+<img src="boards/enclosure-climate-controller/screenshot_all.png" alt="Enclosure Controller all layers" width="100%"/>
 
 2-layer board with most parts on the bottom side (79 of 105). **2 layers · 90 × 150 mm · 105 parts · 94 vias · traces 9.8–59.1 mil.**
 
@@ -150,7 +150,7 @@ The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2
 
 **[Full write-up →](https://github.com/Prateek-elec/power-driver-interface-pcb)**
 
-<img src="boards/power-driver-interface/layout_all.png" alt="Power Driver Interface all layers" width="100%"/>
+<img src="boards/power-driver-interface/screenshot_all.png" alt="Power Driver Interface all layers" width="100%"/>
 
 The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power routing. **4 layers · ≈ 471 × 172 mm · 649 parts · 652 vias · traces 11.8–118.1 mil.**
 
@@ -167,7 +167,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 **[Full write-up →](https://github.com/Prateek-elec/wireless-audio-receiver-oled-pcb)**
 
-<img src="boards/wireless-audio-receiver-oled/layout_all.png" alt="Wireless Audio Receiver all layers" width="100%"/>
+<img src="boards/wireless-audio-receiver-oled/screenshot_all.png" alt="Wireless Audio Receiver all layers" width="100%"/>
 
 4-layer board with GND planes and split power on L3; signals on the outer layers. **4 layers · ≈ 47 × 92 mm · 134 parts · 80 vias · traces 3.9–39.4 mil.**
 
@@ -184,7 +184,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 **[Full write-up →](https://github.com/Prateek-elec/av-audio-mixer-amplifier-pcb)**
 
-<img src="boards/av-audio-mixer-amplifier/layout_all.png" alt="AV Audio Mixer Amplifier all layers" width="100%"/>
+<img src="boards/av-audio-mixer-amplifier/screenshot_all.png" alt="AV Audio Mixer Amplifier all layers" width="100%"/>
 
 4-layer L-shaped board, 344 parts and 2,187 trace segments. **4 layers · 228 × 185 mm · 344 parts · 363 vias · traces 3.9–39.4 mil.**
 
@@ -201,7 +201,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 **[Full write-up →](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb)**
 
-<img src="boards/wireless-mic-receiver-mixer/layout_all.png" alt="Wireless Mic Receiver Mixer all layers" width="100%"/>
+<img src="boards/wireless-mic-receiver-mixer/screenshot_all.png" alt="Wireless Mic Receiver Mixer all layers" width="100%"/>
 
 2-layer, 356 parts with 1,037 vias stitching the two layers together. **2 layers · 220 × 160 mm · 356 parts · 1,037 vias · traces 3.9–50 mil.**
 
@@ -218,7 +218,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 **[Full write-up →](https://github.com/Prateek-elec/av-connector-breakout-pcb)**
 
-<img src="boards/av-connector-breakout/layout_all.png" alt="AV Connector Breakout all layers" width="100%"/>
+<img src="boards/av-connector-breakout/screenshot_all.png" alt="AV Connector Breakout all layers" width="100%"/>
 
 Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 parts · 0 vias · traces 11.8 mil.**
 
@@ -235,7 +235,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 **[Full write-up →](https://github.com/Prateek-elec/isolated-digital-output-module-pcb)**
 
-<img src="boards/isolated-digital-output-module/layout_all.png" alt="Isolated Digital Output Module all layers" width="100%"/>
+<img src="boards/isolated-digital-output-module/screenshot_all.png" alt="Isolated Digital Output Module all layers" width="100%"/>
 
 2-layer board with repeated channels. **2 layers · ≈ 84 × 120 mm · 62 parts · 109 vias · traces 3.9–39.4 mil.**
 
@@ -252,7 +252,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 **[Full write-up →](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb)**
 
-<img src="boards/rs485-temp-humidity-display/layout_all.png" alt="RS-485 Temp & Humidity Display all layers" width="100%"/>
+<img src="boards/rs485-temp-humidity-display/screenshot_all.png" alt="RS-485 Temp & Humidity Display all layers" width="100%"/>
 
 2-layer board, routed with 102 vias. **2 layers · ≈ 79 × 89 mm · 74 parts · 102 vias · traces 3.9–19.7 mil.**
 
@@ -269,7 +269,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 **[Full write-up →](https://github.com/Prateek-elec/isolated-digital-input-module-pcb)**
 
-<img src="boards/isolated-digital-input-module/layout_all.png" alt="Isolated Digital Input Module all layers" width="100%"/>
+<img src="boards/isolated-digital-input-module/screenshot_all.png" alt="Isolated Digital Input Module all layers" width="100%"/>
 
 4-layer board with repeated output channels. **4 layers · 97 × 164 mm · 108 parts · 201 vias · traces 3.9–39.4 mil.**
 
@@ -286,7 +286,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 **[Full write-up →](https://github.com/Prateek-elec/usb-mcu-programmer-pcb)**
 
-<img src="boards/usb-mcu-programmer/layout_all.png" alt="USB MCU Programmer all layers" width="100%"/>
+<img src="boards/usb-mcu-programmer/screenshot_all.png" alt="USB MCU Programmer all layers" width="100%"/>
 
 Long 2-layer board, 132 × 63 mm. **2 layers · 132 × 63 mm · 95 parts · 152 vias · traces 7.9–39.4 mil.**
 
@@ -303,7 +303,7 @@ Long 2-layer board, 132 × 63 mm. **2 layers · 132 × 63 mm · 95 parts · 152 
 
 **[Full write-up →](https://github.com/Prateek-elec/compact-usb-programmer-pcb)**
 
-<img src="boards/compact-usb-programmer/layout_all.png" alt="Compact USB Programmer all layers" width="100%"/>
+<img src="boards/compact-usb-programmer/screenshot_all.png" alt="Compact USB Programmer all layers" width="100%"/>
 
 Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 104 parts · 198 vias · traces 3.9–19.7 mil.**
 
@@ -320,7 +320,7 @@ Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 
 
 **[Full write-up →](https://github.com/Prateek-elec/can-bus-io-controller-pcb)**
 
-<img src="boards/can-bus-io-controller/layout_all.png" alt="CAN Bus I/O Controller all layers" width="100%"/>
+<img src="boards/can-bus-io-controller/screenshot_all.png" alt="CAN Bus I/O Controller all layers" width="100%"/>
 
 4-layer, parts on both sides, 8 plane regions. **4 layers · ≈ 90 × 114 mm · 160 parts · 237 vias · traces 3.9–39.4 mil.**
 
@@ -337,7 +337,7 @@ Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 
 
 **[Full write-up →](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb)**
 
-<img src="boards/16ch-thermocouple-logger/layout_all.png" alt="16-Channel Thermocouple Logger all layers" width="100%"/>
+<img src="boards/16ch-thermocouple-logger/screenshot_all.png" alt="16-Channel Thermocouple Logger all layers" width="100%"/>
 
 4-layer, 383 parts on a 318 mm long board. **4 layers · ≈ 318 × 148 mm · 383 parts · 496 vias · traces 3.9–39.4 mil.**
 
@@ -352,7 +352,7 @@ Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 
 
 ## How the images were made
 
-Each board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn with matplotlib: one colour per copper layer, pads in gold, vias in grey and part outlines in white. Nothing was changed or saved in the boards.
+The main image for each board is a screenshot taken in PADS Professional, with all layers shown. Silkscreen text that names a client's product was blacked out. The top and bottom views were drawn from exported board data: each board was opened read-only through PADS's automation interface, and traces, vias, pads and outlines were exported and drawn with matplotlib. The 2-layer pulse-acquisition controller has no screenshot, so its main image is the drawn one. Nothing was changed or saved in the boards. Each board's own repo has screenshots of every layer.
 
 ## More projects
 
