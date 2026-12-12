@@ -128,6 +128,16 @@ The most-used width is **19.7 mil**. Both outer layers run mostly horizontal. Of
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Pocket USB in-circuit programmer
+- Dense 4-layer layout in 62 x 30 mm
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **compact USB programmer PCB** · **SWD programmer board** · **4 layer small PCB**.
+
+
 ## More layouts
 
 <table>

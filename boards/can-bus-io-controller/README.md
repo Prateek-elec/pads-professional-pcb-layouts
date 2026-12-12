@@ -128,6 +128,16 @@ The most-used width is **3.9 mil**. On the outer layers, L1 runs mostly horizont
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- CAN bus I/O controller with isolated outputs
+- Industrial and vehicle CAN nodes
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **CAN bus IO PCB** · **CAN controller board** · **isolated output CAN node** · **4 layer CAN PCB**.
+
+
 ## More layouts
 
 <table>

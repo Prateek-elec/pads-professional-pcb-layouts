@@ -115,6 +115,16 @@ The most-used width is **11.8 mil**. On the outer layers, L1 runs mostly horizon
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board.
 
+## Applications
+
+- Same circuit as the 4-layer version, re-routed on 2 layers to cut cost
+- Study of what you lose without inner planes
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **2 layer PCB layout** · **4-20mA PCB** · **pulse acquisition board** · **PADS 2 layer example**.
+
+
 ## More layouts
 
 <table>

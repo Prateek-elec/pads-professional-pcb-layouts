@@ -127,6 +127,16 @@ The most-used width is **20 mil**. Both outer layers run mostly 45°. Of the 1,3
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- 16-channel isolated 24 V digital inputs for PLCs
+- Optocoupler input expansion board
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **24V isolated input PCB** · **PLC digital input module** · **TLP281 optocoupler board** · **16 channel DI PCB**.
+
+
 ## More layouts
 
 <table>

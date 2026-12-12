@@ -366,6 +366,31 @@ Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 
 
 The main image for each board is a screenshot taken in PADS Professional, with all layers shown. Silkscreen text that names a client's product was blacked out. The top and bottom views were drawn from exported board data: each board was opened read-only through PADS's automation interface, and traces, vias, pads and outlines were exported and drawn with matplotlib. The 2-layer pulse-acquisition controller has no screenshot, so its main image is the drawn one. Nothing was changed or saved in the boards. Each board's page has screenshots of every layer.
 
+## Applications
+
+- Real-world PADS Professional example projects to open and study
+- Seeing how layouts handle power, analog, RF and digital on 2-6 layers
+- Hiring reference for PCB layout work
+
+## FAQ
+
+<details><summary><b>Can I open the files?</b></summary>
+
+Yes. Each board has a design-files zip; open PCB/*.pcb in PADS Professional VX.2.12 or newer.
+
+</details>
+
+<details><summary><b>Can I manufacture them?</b></summary>
+
+No. The designs belong to their owners and are shared for study only.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **PADS Professional example projects** · **PADS layout examples** · **Xpedition PCB examples** · **PCB layout portfolio** · **multilayer PCB design examples** · **PADS Pro design files**.
+
+
 ## More projects
 
 <table>

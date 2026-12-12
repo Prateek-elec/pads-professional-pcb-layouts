@@ -121,6 +121,16 @@ The most-used width is **19.7 mil**. On the outer layers, L1 runs mostly horizon
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- RS-485 / Modbus temperature and humidity display
+- SHT31 sensor with 7-segment readout
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **RS485 temperature humidity PCB** · **SHT31 display board** · **7 segment display PCB** · **temperature humidity display**.
+
+
 ## More layouts
 
 <table>

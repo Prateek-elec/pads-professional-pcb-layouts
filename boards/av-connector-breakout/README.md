@@ -121,6 +121,16 @@ The most-used width is **11.8 mil**. Both outer layers run mostly vertical. Of t
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Audio/video connector breakout and adapter board
+- Simple 2-layer connector routing reference
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **AV breakout board** · **connector adapter PCB** · **2 layer breakout PCB**.
+
+
 ## More layouts
 
 <table>

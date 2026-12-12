@@ -129,6 +129,16 @@ The most-used width is **19.7 mil**. Both outer layers run mostly horizontal. Of
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- AV mixer-amplifier with mic, line and video inputs
+- L-shaped 4-layer mixed-signal layout
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **audio mixer amplifier PCB** · **AV switch PCB** · **4 layer audio PCB** · **mic preamp mixer PCB**.
+
+
 ## More layouts
 
 <table>

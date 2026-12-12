@@ -121,6 +121,16 @@ The most-used width is **6 mil**. Both outer layers run mostly horizontal. Of th
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- PLC-style isolated digital outputs with solid-state relays
+- Industrial I/O expansion
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **isolated digital output PCB** · **SSR output module** · **PLC IO board** · **optocoupler output PCB**.
+
+
 ## More layouts
 
 <table>

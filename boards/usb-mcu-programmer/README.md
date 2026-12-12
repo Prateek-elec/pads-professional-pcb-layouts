@@ -121,6 +121,16 @@ The most-used width is **7.9 mil**. Both outer layers run mostly horizontal. Of 
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- USB in-circuit programmer / debugger for microcontrollers
+- JTAG and UART programming tool
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **USB MCU programmer PCB** · **JTAG programmer board** · **in-circuit programmer design**.
+
+
 ## More layouts
 
 <table>

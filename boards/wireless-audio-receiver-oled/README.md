@@ -128,6 +128,16 @@ The most-used width is **13 mil**. Both outer layers run mostly vertical. Of the
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Portable wireless audio receiver / headphone receiver
+- Battery product with OLED, USB charging and RF module
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **wireless audio receiver PCB** · **OLED audio device PCB** · **4 layer portable audio** · **RF audio module board**.
+
+
 ## More layouts
 
 <table>

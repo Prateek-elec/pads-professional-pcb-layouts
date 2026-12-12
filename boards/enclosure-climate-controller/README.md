@@ -122,6 +122,16 @@ The most-used width is **9.8 mil**. On the outer layers, L1 runs mostly horizont
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Cabinet / enclosure climate control: fan, heater, door switch
+- ATmega128 controller with RTC, LCD and RS-485
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **enclosure controller PCB** · **fan heater controller** · **ATmega128 PCB** · **RS485 controller board** · **DS12C887 RTC**.
+
+
 ## More layouts
 
 <table>

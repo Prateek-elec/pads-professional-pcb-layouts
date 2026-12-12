@@ -122,6 +122,17 @@ The most-used width is **10 mil**. Both outer layers run mostly vertical. Of the
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- 4-channel precision measurement (strain, bridge, sensor inputs)
+- 24-bit ADC layout with analog/digital ground split
+- Lab and industrial DAQ
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **24-bit ADC PCB** · **ADS1224 PCB** · **precision DAQ board** · **4 channel ADC layout** · **analog ground split**.
+
+
 ## More layouts
 
 <table>
