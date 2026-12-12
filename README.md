@@ -30,288 +30,322 @@ My most complex layout, a [14-layer FPGA + dual DDR2 board](https://github.com/P
 
 ## Highlights
 
-- **Same circuit, two stackups:** [T200](#t200) is a 4-layer layout and [T2000](#t2000) is the same 323-part circuit re-routed on 2 layers. Losing two layers roughly doubled the via count (336 → 657).
-- **Double-sided placement:** [T100](#t100) puts 129 of its 284 parts on the bottom, and [T400](#t400) has most parts on the bottom side.
-- **Big boards:** [T500](#t500) has 649 parts and 406 nets; [W009](#w009) has 383 parts on a 318 mm board.
+- **Same circuit, two stackups:** [Pulse Acquisition Controller (4L)](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) is a 4-layer layout and [Pulse Acquisition Controller (2L)](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) is the same 323-part circuit re-routed on 2 layers. Losing two layers roughly doubled the via count (336 → 657).
+- **Double-sided placement:** [Portable Media Player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) puts 129 of its 284 parts on the bottom, and [Enclosure Controller](https://github.com/Prateek-elec/enclosure-climate-controller-pcb) has most parts on the bottom side.
+- **Big boards:** [Power Driver Interface](https://github.com/Prateek-elec/power-driver-interface-pcb) has 649 parts and 406 nets; [16-Channel Thermocouple Logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) has 383 parts on a 318 mm board.
 - **Power routing:** traces from 3.9 mil at fine-pitch pins up to 118 mil for high-current paths, plus plane regions for split supplies and grounds.
 
 ## All boards
 
 | Board | Layers | Size | Parts (top / bottom) | Nets routed | Vias | Trace widths |
 |---|---|---|---|---|---|---|
-| [T100](#t100) | 6 | 109 × 60 mm | 284 (155 / 129) | 212 / 212 | 623 | 5.9–19.7 mil |
-| [T200](#t200) | 4 | 245 × 185 mm | 323 (323 / 0) | 243 / 243 | 336 | 3.9–118.1 mil |
-| [T2000](#t2000) | 2 | 245 × 185 mm | 323 (323 / 0) | 241 / 243 | 657 | 11.8–118.1 mil |
-| [T300](#t300) | 2 | 105 × 116 mm | 192 (192 / 0) | 141 / 141 | 351 | 7.9–78.7 mil |
-| [T400](#t400) | 2 | 90 × 150 mm | 105 (26 / 79) | 116 / 116 | 94 | 9.8–59.1 mil |
-| [T500](#t500) | 4 | ≈ 471 × 172 mm | 649 (649 / 0) | 406 / 406 | 652 | 11.8–118.1 mil |
-| [T600](#t600) | 4 | ≈ 47 × 92 mm | 134 (108 / 26) | 92 / 92 | 80 | 3.9–39.4 mil |
-| [T700](#t700) | 4 | 228 × 185 mm | 344 (340 / 4) | 232 / 232 | 363 | 3.9–39.4 mil |
-| [T800](#t800) | 2 | 220 × 160 mm | 356 (356 / 0) | 232 / 232 | 1,037 | 3.9–50 mil |
-| [W001](#w001) | 2 | ≈ 90 × 62 mm | 8 (8 / 0) | 27 / 27 | 0 | 11.8 mil |
-| [W002](#w002) | 2 | ≈ 84 × 120 mm | 62 (60 / 2) | 79 / 79 | 109 | 3.9–39.4 mil |
-| [W003](#w003) | 2 | ≈ 79 × 89 mm | 74 (69 / 5) | 61 / 61 | 102 | 3.9–19.7 mil |
-| [W004](#w004) | 4 | 97 × 164 mm | 108 (106 / 2) | 118 / 118 | 201 | 3.9–39.4 mil |
-| [W006](#w006) | 2 | 132 × 63 mm | 95 (94 / 1) | 78 / 79 | 152 | 7.9–39.4 mil |
-| [W007](#w007) | 4 | ≈ 62 × 30 mm | 104 (103 / 1) | 97 / 97 | 198 | 3.9–19.7 mil |
-| [W008](#w008) | 4 | ≈ 90 × 114 mm | 160 (99 / 61) | 161 / 161 | 237 | 3.9–39.4 mil |
-| [W009](#w009) | 4 | ≈ 318 × 148 mm | 383 (373 / 10) | 286 / 286 | 496 | 3.9–39.4 mil |
+| [Portable Media Player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) | 6 | 109 × 60 mm | 284 (155 / 129) | 212 / 212 | 623 | 5.9–19.7 mil |
+| [Pulse Acquisition Controller (4L)](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) | 4 | 245 × 185 mm | 323 (323 / 0) | 243 / 243 | 336 | 3.9–118.1 mil |
+| [Pulse Acquisition Controller (2L)](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) | 2 | 245 × 185 mm | 323 (323 / 0) | 241 / 243 | 657 | 11.8–118.1 mil |
+| [4-Channel Precision ADC](https://github.com/Prateek-elec/4ch-precision-adc-daq-pcb) | 2 | 105 × 116 mm | 192 (192 / 0) | 141 / 141 | 351 | 7.9–78.7 mil |
+| [Enclosure Controller](https://github.com/Prateek-elec/enclosure-climate-controller-pcb) | 2 | 90 × 150 mm | 105 (26 / 79) | 116 / 116 | 94 | 9.8–59.1 mil |
+| [Power Driver Interface](https://github.com/Prateek-elec/power-driver-interface-pcb) | 4 | ≈ 471 × 172 mm | 649 (649 / 0) | 406 / 406 | 652 | 11.8–118.1 mil |
+| [Wireless Audio Receiver](https://github.com/Prateek-elec/wireless-audio-receiver-oled-pcb) | 4 | ≈ 47 × 92 mm | 134 (108 / 26) | 92 / 92 | 80 | 3.9–39.4 mil |
+| [AV Audio Mixer Amplifier](https://github.com/Prateek-elec/av-audio-mixer-amplifier-pcb) | 4 | 228 × 185 mm | 344 (340 / 4) | 232 / 232 | 363 | 3.9–39.4 mil |
+| [Wireless Mic Receiver Mixer](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb) | 2 | 220 × 160 mm | 356 (356 / 0) | 232 / 232 | 1,037 | 3.9–50 mil |
+| [AV Connector Breakout](https://github.com/Prateek-elec/av-connector-breakout-pcb) | 2 | ≈ 90 × 62 mm | 8 (8 / 0) | 27 / 27 | 0 | 11.8 mil |
+| [Isolated Digital Output Module](https://github.com/Prateek-elec/isolated-digital-output-module-pcb) | 2 | ≈ 84 × 120 mm | 62 (60 / 2) | 79 / 79 | 109 | 3.9–39.4 mil |
+| [RS-485 Temp & Humidity Display](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb) | 2 | ≈ 79 × 89 mm | 74 (69 / 5) | 61 / 61 | 102 | 3.9–19.7 mil |
+| [Isolated Digital Input Module](https://github.com/Prateek-elec/isolated-digital-input-module-pcb) | 4 | 97 × 164 mm | 108 (106 / 2) | 118 / 118 | 201 | 3.9–39.4 mil |
+| [USB MCU Programmer](https://github.com/Prateek-elec/usb-mcu-programmer-pcb) | 2 | 132 × 63 mm | 95 (94 / 1) | 78 / 79 | 152 | 7.9–39.4 mil |
+| [Compact USB Programmer](https://github.com/Prateek-elec/compact-usb-programmer-pcb) | 4 | ≈ 62 × 30 mm | 104 (103 / 1) | 97 / 97 | 198 | 3.9–19.7 mil |
+| [CAN Bus I/O Controller](https://github.com/Prateek-elec/can-bus-io-controller-pcb) | 4 | ≈ 90 × 114 mm | 160 (99 / 61) | 161 / 161 | 237 | 3.9–39.4 mil |
+| [16-Channel Thermocouple Logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) | 4 | ≈ 318 × 148 mm | 383 (373 / 10) | 286 / 286 | 496 | 3.9–39.4 mil |
 
 Sizes marked ≈ are measured from the copper, because those boards had no final outline drawn.
 
 ## Gallery
 
-### T100
+### Portable Media Player
 
-<img src="boards/T100/layout_all.png" alt="T100 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb)**
+
+<img src="boards/portable-media-player-fm-radio/layout_all.png" alt="Portable Media Player all layers" width="100%"/>
 
 6-layer, parts on both sides (155 top / 129 bottom), a fine-pitch BGA in the middle. **6 layers · 109 × 60 mm · 284 parts · 623 vias · traces 5.9–19.7 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T100/layout_top.png" alt="T100 top"/></td>
-<td width="50%"><img src="boards/T100/layout_bottom.png" alt="T100 bottom"/></td>
+<td width="50%"><img src="boards/portable-media-player-fm-radio/layout_top.png" alt="Portable Media Player top"/></td>
+<td width="50%"><img src="boards/portable-media-player-fm-radio/layout_bottom.png" alt="Portable Media Player bottom"/></td>
 </tr></table>
 
 </details>
 
-### T200
+### Pulse Acquisition Controller (4L)
 
-<img src="boards/T200/layout_all.png" alt="T200 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb)**
+
+<img src="boards/pulse-acquisition-controller-4-layer/layout_all.png" alt="Pulse Acquisition Controller (4L) all layers" width="100%"/>
 
 4-layer version of a large mixed-signal board; wide power pours up to 118 mil. **4 layers · 245 × 185 mm · 323 parts · 336 vias · traces 3.9–118.1 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T200/layout_top.png" alt="T200 top"/></td>
-<td width="50%"><img src="boards/T200/layout_bottom.png" alt="T200 bottom"/></td>
+<td width="50%"><img src="boards/pulse-acquisition-controller-4-layer/layout_top.png" alt="Pulse Acquisition Controller (4L) top"/></td>
+<td width="50%"><img src="boards/pulse-acquisition-controller-4-layer/layout_bottom.png" alt="Pulse Acquisition Controller (4L) bottom"/></td>
 </tr></table>
 
 </details>
 
-### T2000
+### Pulse Acquisition Controller (2L)
 
-<img src="boards/T2000/layout_all.png" alt="T2000 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb)**
 
-The same circuit as T200, re-laid out on **2 layers** (241 of 243 nets routed; the last two are ground). **2 layers · 245 × 185 mm · 323 parts · 657 vias · traces 11.8–118.1 mil.**
+<img src="boards/pulse-acquisition-controller-2-layer/layout_all.png" alt="Pulse Acquisition Controller (2L) all layers" width="100%"/>
+
+The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2 layers** (241 of 243 nets routed; the last two are ground). **2 layers · 245 × 185 mm · 323 parts · 657 vias · traces 11.8–118.1 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T2000/layout_top.png" alt="T2000 top"/></td>
-<td width="50%"><img src="boards/T2000/layout_bottom.png" alt="T2000 bottom"/></td>
+<td width="50%"><img src="boards/pulse-acquisition-controller-2-layer/layout_top.png" alt="Pulse Acquisition Controller (2L) top"/></td>
+<td width="50%"><img src="boards/pulse-acquisition-controller-2-layer/layout_bottom.png" alt="Pulse Acquisition Controller (2L) bottom"/></td>
 </tr></table>
 
 </details>
 
-### T300
+### 4-Channel Precision ADC
 
-<img src="boards/T300/layout_all.png" alt="T300 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/4ch-precision-adc-daq-pcb)**
+
+<img src="boards/4ch-precision-adc-daq/layout_all.png" alt="4-Channel Precision ADC all layers" width="100%"/>
 
 2-layer board with five copper-pour regions and power traces up to 78.7 mil. **2 layers · 105 × 116 mm · 192 parts · 351 vias · traces 7.9–78.7 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T300/layout_top.png" alt="T300 top"/></td>
-<td width="50%"><img src="boards/T300/layout_bottom.png" alt="T300 bottom"/></td>
+<td width="50%"><img src="boards/4ch-precision-adc-daq/layout_top.png" alt="4-Channel Precision ADC top"/></td>
+<td width="50%"><img src="boards/4ch-precision-adc-daq/layout_bottom.png" alt="4-Channel Precision ADC bottom"/></td>
 </tr></table>
 
 </details>
 
-### T400
+### Enclosure Controller
 
-<img src="boards/T400/layout_all.png" alt="T400 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/enclosure-climate-controller-pcb)**
+
+<img src="boards/enclosure-climate-controller/layout_all.png" alt="Enclosure Controller all layers" width="100%"/>
 
 2-layer board with most parts on the bottom side (79 of 105). **2 layers · 90 × 150 mm · 105 parts · 94 vias · traces 9.8–59.1 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T400/layout_top.png" alt="T400 top"/></td>
-<td width="50%"><img src="boards/T400/layout_bottom.png" alt="T400 bottom"/></td>
+<td width="50%"><img src="boards/enclosure-climate-controller/layout_top.png" alt="Enclosure Controller top"/></td>
+<td width="50%"><img src="boards/enclosure-climate-controller/layout_bottom.png" alt="Enclosure Controller bottom"/></td>
 </tr></table>
 
 </details>
 
-### T500
+### Power Driver Interface
 
-<img src="boards/T500/layout_all.png" alt="T500 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/power-driver-interface-pcb)**
+
+<img src="boards/power-driver-interface/layout_all.png" alt="Power Driver Interface all layers" width="100%"/>
 
 The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power routing. **4 layers · ≈ 471 × 172 mm · 649 parts · 652 vias · traces 11.8–118.1 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T500/layout_top.png" alt="T500 top"/></td>
-<td width="50%"><img src="boards/T500/layout_bottom.png" alt="T500 bottom"/></td>
+<td width="50%"><img src="boards/power-driver-interface/layout_top.png" alt="Power Driver Interface top"/></td>
+<td width="50%"><img src="boards/power-driver-interface/layout_bottom.png" alt="Power Driver Interface bottom"/></td>
 </tr></table>
 
 </details>
 
-### T600
+### Wireless Audio Receiver
 
-<img src="boards/T600/layout_all.png" alt="T600 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/wireless-audio-receiver-oled-pcb)**
+
+<img src="boards/wireless-audio-receiver-oled/layout_all.png" alt="Wireless Audio Receiver all layers" width="100%"/>
 
 4-layer board with GND planes and split power on L3; signals on the outer layers. **4 layers · ≈ 47 × 92 mm · 134 parts · 80 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T600/layout_top.png" alt="T600 top"/></td>
-<td width="50%"><img src="boards/T600/layout_bottom.png" alt="T600 bottom"/></td>
+<td width="50%"><img src="boards/wireless-audio-receiver-oled/layout_top.png" alt="Wireless Audio Receiver top"/></td>
+<td width="50%"><img src="boards/wireless-audio-receiver-oled/layout_bottom.png" alt="Wireless Audio Receiver bottom"/></td>
 </tr></table>
 
 </details>
 
-### T700
+### AV Audio Mixer Amplifier
 
-<img src="boards/T700/layout_all.png" alt="T700 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/av-audio-mixer-amplifier-pcb)**
+
+<img src="boards/av-audio-mixer-amplifier/layout_all.png" alt="AV Audio Mixer Amplifier all layers" width="100%"/>
 
 4-layer L-shaped board, 344 parts and 2,187 trace segments. **4 layers · 228 × 185 mm · 344 parts · 363 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T700/layout_top.png" alt="T700 top"/></td>
-<td width="50%"><img src="boards/T700/layout_bottom.png" alt="T700 bottom"/></td>
+<td width="50%"><img src="boards/av-audio-mixer-amplifier/layout_top.png" alt="AV Audio Mixer Amplifier top"/></td>
+<td width="50%"><img src="boards/av-audio-mixer-amplifier/layout_bottom.png" alt="AV Audio Mixer Amplifier bottom"/></td>
 </tr></table>
 
 </details>
 
-### T800
+### Wireless Mic Receiver Mixer
 
-<img src="boards/T800/layout_all.png" alt="T800 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb)**
+
+<img src="boards/wireless-mic-receiver-mixer/layout_all.png" alt="Wireless Mic Receiver Mixer all layers" width="100%"/>
 
 2-layer, 356 parts with 1,037 vias stitching the two layers together. **2 layers · 220 × 160 mm · 356 parts · 1,037 vias · traces 3.9–50 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/T800/layout_top.png" alt="T800 top"/></td>
-<td width="50%"><img src="boards/T800/layout_bottom.png" alt="T800 bottom"/></td>
+<td width="50%"><img src="boards/wireless-mic-receiver-mixer/layout_top.png" alt="Wireless Mic Receiver Mixer top"/></td>
+<td width="50%"><img src="boards/wireless-mic-receiver-mixer/layout_bottom.png" alt="Wireless Mic Receiver Mixer bottom"/></td>
 </tr></table>
 
 </details>
 
-### W001
+### AV Connector Breakout
 
-<img src="boards/W001/layout_all.png" alt="W001 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/av-connector-breakout-pcb)**
+
+<img src="boards/av-connector-breakout/layout_all.png" alt="AV Connector Breakout all layers" width="100%"/>
 
 Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 parts · 0 vias · traces 11.8 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W001/layout_top.png" alt="W001 top"/></td>
-<td width="50%"><img src="boards/W001/layout_bottom.png" alt="W001 bottom"/></td>
+<td width="50%"><img src="boards/av-connector-breakout/layout_top.png" alt="AV Connector Breakout top"/></td>
+<td width="50%"><img src="boards/av-connector-breakout/layout_bottom.png" alt="AV Connector Breakout bottom"/></td>
 </tr></table>
 
 </details>
 
-### W002
+### Isolated Digital Output Module
 
-<img src="boards/W002/layout_all.png" alt="W002 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/isolated-digital-output-module-pcb)**
+
+<img src="boards/isolated-digital-output-module/layout_all.png" alt="Isolated Digital Output Module all layers" width="100%"/>
 
 2-layer board with repeated channels. **2 layers · ≈ 84 × 120 mm · 62 parts · 109 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W002/layout_top.png" alt="W002 top"/></td>
-<td width="50%"><img src="boards/W002/layout_bottom.png" alt="W002 bottom"/></td>
+<td width="50%"><img src="boards/isolated-digital-output-module/layout_top.png" alt="Isolated Digital Output Module top"/></td>
+<td width="50%"><img src="boards/isolated-digital-output-module/layout_bottom.png" alt="Isolated Digital Output Module bottom"/></td>
 </tr></table>
 
 </details>
 
-### W003
+### RS-485 Temp & Humidity Display
 
-<img src="boards/W003/layout_all.png" alt="W003 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb)**
+
+<img src="boards/rs485-temp-humidity-display/layout_all.png" alt="RS-485 Temp & Humidity Display all layers" width="100%"/>
 
 2-layer board, routed with 102 vias. **2 layers · ≈ 79 × 89 mm · 74 parts · 102 vias · traces 3.9–19.7 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W003/layout_top.png" alt="W003 top"/></td>
-<td width="50%"><img src="boards/W003/layout_bottom.png" alt="W003 bottom"/></td>
+<td width="50%"><img src="boards/rs485-temp-humidity-display/layout_top.png" alt="RS-485 Temp & Humidity Display top"/></td>
+<td width="50%"><img src="boards/rs485-temp-humidity-display/layout_bottom.png" alt="RS-485 Temp & Humidity Display bottom"/></td>
 </tr></table>
 
 </details>
 
-### W004
+### Isolated Digital Input Module
 
-<img src="boards/W004/layout_all.png" alt="W004 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/isolated-digital-input-module-pcb)**
+
+<img src="boards/isolated-digital-input-module/layout_all.png" alt="Isolated Digital Input Module all layers" width="100%"/>
 
 4-layer board with repeated output channels. **4 layers · 97 × 164 mm · 108 parts · 201 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W004/layout_top.png" alt="W004 top"/></td>
-<td width="50%"><img src="boards/W004/layout_bottom.png" alt="W004 bottom"/></td>
+<td width="50%"><img src="boards/isolated-digital-input-module/layout_top.png" alt="Isolated Digital Input Module top"/></td>
+<td width="50%"><img src="boards/isolated-digital-input-module/layout_bottom.png" alt="Isolated Digital Input Module bottom"/></td>
 </tr></table>
 
 </details>
 
-### W006
+### USB MCU Programmer
 
-<img src="boards/W006/layout_all.png" alt="W006 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/usb-mcu-programmer-pcb)**
+
+<img src="boards/usb-mcu-programmer/layout_all.png" alt="USB MCU Programmer all layers" width="100%"/>
 
 Long 2-layer board, 132 × 63 mm. **2 layers · 132 × 63 mm · 95 parts · 152 vias · traces 7.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W006/layout_top.png" alt="W006 top"/></td>
-<td width="50%"><img src="boards/W006/layout_bottom.png" alt="W006 bottom"/></td>
+<td width="50%"><img src="boards/usb-mcu-programmer/layout_top.png" alt="USB MCU Programmer top"/></td>
+<td width="50%"><img src="boards/usb-mcu-programmer/layout_bottom.png" alt="USB MCU Programmer bottom"/></td>
 </tr></table>
 
 </details>
 
-### W007
+### Compact USB Programmer
 
-<img src="boards/W007/layout_all.png" alt="W007 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/compact-usb-programmer-pcb)**
+
+<img src="boards/compact-usb-programmer/layout_all.png" alt="Compact USB Programmer all layers" width="100%"/>
 
 Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 104 parts · 198 vias · traces 3.9–19.7 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W007/layout_top.png" alt="W007 top"/></td>
-<td width="50%"><img src="boards/W007/layout_bottom.png" alt="W007 bottom"/></td>
+<td width="50%"><img src="boards/compact-usb-programmer/layout_top.png" alt="Compact USB Programmer top"/></td>
+<td width="50%"><img src="boards/compact-usb-programmer/layout_bottom.png" alt="Compact USB Programmer bottom"/></td>
 </tr></table>
 
 </details>
 
-### W008
+### CAN Bus I/O Controller
 
-<img src="boards/W008/layout_all.png" alt="W008 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/can-bus-io-controller-pcb)**
+
+<img src="boards/can-bus-io-controller/layout_all.png" alt="CAN Bus I/O Controller all layers" width="100%"/>
 
 4-layer, parts on both sides, 8 plane regions. **4 layers · ≈ 90 × 114 mm · 160 parts · 237 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W008/layout_top.png" alt="W008 top"/></td>
-<td width="50%"><img src="boards/W008/layout_bottom.png" alt="W008 bottom"/></td>
+<td width="50%"><img src="boards/can-bus-io-controller/layout_top.png" alt="CAN Bus I/O Controller top"/></td>
+<td width="50%"><img src="boards/can-bus-io-controller/layout_bottom.png" alt="CAN Bus I/O Controller bottom"/></td>
 </tr></table>
 
 </details>
 
-### W009
+### 16-Channel Thermocouple Logger
 
-<img src="boards/W009/layout_all.png" alt="W009 all layers" width="100%"/>
+**[Full write-up →](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb)**
+
+<img src="boards/16ch-thermocouple-logger/layout_all.png" alt="16-Channel Thermocouple Logger all layers" width="100%"/>
 
 4-layer, 383 parts on a 318 mm long board. **4 layers · ≈ 318 × 148 mm · 383 parts · 496 vias · traces 3.9–39.4 mil.**
 
 <details><summary>Top and bottom layers</summary>
 
 <table><tr>
-<td width="50%"><img src="boards/W009/layout_top.png" alt="W009 top"/></td>
-<td width="50%"><img src="boards/W009/layout_bottom.png" alt="W009 bottom"/></td>
+<td width="50%"><img src="boards/16ch-thermocouple-logger/layout_top.png" alt="16-Channel Thermocouple Logger top"/></td>
+<td width="50%"><img src="boards/16ch-thermocouple-logger/layout_bottom.png" alt="16-Channel Thermocouple Logger bottom"/></td>
 </tr></table>
 
 </details>
