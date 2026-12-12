@@ -17,7 +17,7 @@
 
 A portfolio of layout work. Each board here was placed and routed by me in PADS Professional. The circuits belong to their owners, so **this repo shows the layouts only**: images drawn from the board geometry, plus the numbers behind them. No schematics, netlists or project files are included.
 
-For a layout with full design files, see the [14-layer FPGA + dual DDR2 board](https://github.com/Prateek-elec/fpga-ddr2-sodimm-board).
+My most complex layout, a [14-layer FPGA + dual DDR2 board](https://github.com/Prateek-elec/fpga-ddr2-sodimm-board), has its own repo with the stackup and every signal layer.
 
 | | |
 |---|---|
