@@ -1,0 +1,129 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="Isolated Digital Input Module" width="100%"/>
+
+**16-channel isolated digital-input module for 24 V field signals. A 4-layer, 97 × 164 mm PCB layout with 108 parts and 118 nets, placed and routed in Siemens PADS Professional.**
+
+![layers](https://img.shields.io/badge/layers-4-a855f7?style=for-the-badge)
+![parts](https://img.shields.io/badge/parts-108-3b82f6?style=for-the-badge)
+![nets routed](https://img.shields.io/badge/nets%20routed-118%2F118-22c55e?style=for-the-badge)
+![vias](https://img.shields.io/badge/vias-201-f97316?style=for-the-badge)
+![PADS](https://img.shields.io/badge/PADS-Professional-0F4C81?style=for-the-badge)
+
+</div>
+
+---
+
+<img src="docs/screenshots/all.png" alt="PADS Professional screenshot, all layers" width="100%"/>
+<sub>Screenshot from PADS Professional with all layers shown.</sub>
+
+## Highlights
+
+- 4-layer board with repeated output channels.
+- 3.6 m of traces in 2,078 segments, from 3.9 mil at fine-pitch pins up to 39.4 mil for power.
+
+> **About this board.** This is a layout portfolio piece. The circuit belongs to its owner, so this page shows **the layout only**: screenshots from PADS, images drawn from the board geometry, and the numbers behind them. No schematic, netlist, part numbers or project files are included. It is part of the [pads-professional-pcb-layouts](https://github.com/Prateek-elec/pads-professional-pcb-layouts) collection.
+
+## Screenshots from PADS Professional
+
+These are screenshots of the finished layout, taken in PADS Professional. The image at the top shows all layers together.
+
+<table>
+<tr><td align="center" width="50%"><img src="docs/screenshots/L1.png" alt="Top layer"/><br/><sub>Top layer</sub></td><td align="center" width="50%"><img src="docs/screenshots/bottom.png" alt="Bottom layer"/><br/><sub>Bottom layer</sub></td></tr>
+</table>
+
+## At a glance
+
+| | |
+|---|---|
+| Layers | 4 |
+| Size | 97 × 164 mm |
+| Area | 158.9 cm² |
+| Parts | 108 (106 top, 2 bottom) |
+| Pins | 438 SMD, 74 through-hole |
+| Nets | 118 (118 fully routed) |
+| Trace length | 3.63 m in 2,078 segments |
+| Vias | 201 |
+| Density | 0.68 parts/cm², 3.22 pins/cm², 1.27 vias/cm² |
+
+## Layer stackup
+
+| Layer | Role | Traces | Main direction | Widths | Copper areas |
+|---|---|---|---|---|---|
+| L1 (top) | Signal | 2.36 m, 1,736 segments | 45° (30% H / 29% V / 40% 45°) | 3.9–20 mil | 3 ground planes, 1 ground pour, 1 power pour |
+| L2 (inner) | Signal | 0.10 m, 37 segments | 45° (7% H / 28% V / 65% 45°) | 12–20 mil | – |
+| L3 (inner) | Signal | 0.09 m, 20 segments | vertical (17% H / 57% V / 26% 45°) | 20–39.4 mil | 2 power pours |
+| L4 (bottom) | Signal | 1.08 m, 285 segments | 45° (31% H / 20% V / 49% 45°) | 11.8–20.1 mil | 1 ground plane, 1 power pour |
+
+## Routing analysis
+
+<img src="docs/charts.png" alt="Trace width and per-layer direction charts" width="100%"/>
+
+| Width class | Share of trace length |
+|---|---|
+| Fine (under 8 mil), for fine-pitch pins and escapes | 1% |
+| Signal (8–20 mil) | 14% |
+| Power (20 mil and up) | 85% |
+
+The most-used width is **20 mil**. Both outer layers run mostly 45°. Of the 1,329 trace corners, **77% are 45° bends**, 281 are 90° and 20 are sharper than 90°.
+
+## Vias
+
+| | |
+|---|---|
+| Total | 201 |
+| Padstacks | `06-03` × 149, `08-05` × 52 |
+| Spans | L1–L4 × 201 |
+| Density | 1.27 per cm² |
+
+## Design rules
+
+| Rule | Value |
+|---|---|
+| Minimum trace width | 3.9 mil |
+| Typical trace width (net class) | 12.0 mil |
+| Maximum trace width | 20.0 mil |
+| Board keep-outs | 12 |
+
+## Placement
+
+<img src="docs/placement.png" alt="Placement by side" width="100%"/>
+
+106 parts on the top side and 2 on the bottom, 0.68 parts per cm².
+
+## Every layer (rendered from exported data)
+
+<table>
+<tr>
+<td width="50%"><img src="docs/layer_L1.png" alt="Layer L1"/><br/><sub><b>L1</b> (top)</sub></td>
+<td width="50%"><img src="docs/layer_L2.png" alt="Layer L2"/><br/><sub><b>L2</b> (inner)</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/layer_L3.png" alt="Layer L3"/><br/><sub><b>L3</b> (inner)</sub></td>
+<td width="50%"><img src="docs/layer_L4.png" alt="Layer L4"/><br/><sub><b>L4</b> (bottom)</sub></td>
+</tr>
+</table>
+
+## How the images were made
+
+The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
+
+## More layouts
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts"><img src="https://raw.githubusercontent.com/Prateek-elec/pads-professional-pcb-layouts/main/docs/banner.png" alt="All PADS layouts"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/pads-professional-pcb-layouts">All 17 PADS layouts</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/fpga-ddr2-sodimm-board"><img src="https://raw.githubusercontent.com/Prateek-elec/fpga-ddr2-sodimm-board/main/docs/banner.png" alt="FPGA + dual DDR2 board"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/fpga-ddr2-sodimm-board">14-layer FPGA + DDR2 board</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/pcbly-toolkit"><img src="https://raw.githubusercontent.com/Prateek-elec/pcbly-toolkit/main/docs/banner.png" alt="PCBly PCB calculator"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/pcbly-toolkit">PCBly PCB calculator</a></b></sub></td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+**If this layout helped you, drop a ⭐.**
+
+[![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+</div>
