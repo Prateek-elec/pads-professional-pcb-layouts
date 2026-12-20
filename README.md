@@ -42,8 +42,8 @@ The other twelve boards have full pages in this repo, under [`boards/`](boards/)
 
 ## Highlights
 
-- **Same circuit, two stackups:** [Pulse Acquisition Controller (4L)](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) is a 4-layer layout and [Pulse Acquisition Controller (2L)](boards/pulse-acquisition-controller-2-layer/) is the same 323-part circuit re-routed on 2 layers. Losing two layers roughly doubled the via count (336 → 657).
-- **Double-sided placement:** [Portable Media Player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) puts 129 of its 284 parts on the bottom, and [Enclosure Controller](boards/enclosure-climate-controller/) has most parts on the bottom side.
+- **Same circuit, two stackups:** [Pulse Acquisition Controller (4L)](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) is a 4-layer layout and [Pulse Acquisition Controller (2L)](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) is the same 323-part circuit re-routed on 2 layers. Losing two layers roughly doubled the via count (336 → 657).
+- **Double-sided placement:** [Portable Media Player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) puts 129 of its 284 parts on the bottom, and [Enclosure Controller](https://github.com/Prateek-elec/enclosure-climate-controller-pcb) has most parts on the bottom side.
 - **Big boards:** [Power Driver Interface](https://github.com/Prateek-elec/power-driver-interface-pcb) has 649 parts and 406 nets; [16-Channel Thermocouple Logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) has 383 parts on a 318 mm board.
 - **Power routing:** traces from 3.9 mil at fine-pitch pins up to 118 mil for high-current paths, plus plane regions for split supplies and grounds.
 
@@ -53,20 +53,20 @@ The other twelve boards have full pages in this repo, under [`boards/`](boards/)
 |---|---|---|---|---|---|---|
 | [Portable Media Player](https://github.com/Prateek-elec/portable-media-player-fm-radio-pcb) | 6 | 109 × 60 mm | 284 (155 / 129) | 212 / 212 | 623 | 5.9–19.7 mil |
 | [Pulse Acquisition Controller (4L)](https://github.com/Prateek-elec/pulse-acquisition-controller-4-layer-pcb) | 4 | 245 × 185 mm | 323 (323 / 0) | 243 / 243 | 336 | 3.9–118.1 mil |
-| [Pulse Acquisition Controller (2L)](boards/pulse-acquisition-controller-2-layer/) | 2 | 245 × 185 mm | 323 (323 / 0) | 241 / 243 | 657 | 11.8–118.1 mil |
-| [4-Channel Precision ADC](boards/4ch-precision-adc-daq/) | 2 | 105 × 116 mm | 192 (192 / 0) | 141 / 141 | 351 | 7.9–78.7 mil |
-| [Enclosure Controller](boards/enclosure-climate-controller/) | 2 | 90 × 150 mm | 105 (26 / 79) | 116 / 116 | 94 | 9.8–59.1 mil |
+| [Pulse Acquisition Controller (2L)](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) | 2 | 245 × 185 mm | 323 (323 / 0) | 241 / 243 | 657 | 11.8–118.1 mil |
+| [4-Channel Precision ADC](https://github.com/Prateek-elec/4ch-precision-adc-daq-pcb) | 2 | 105 × 116 mm | 192 (192 / 0) | 141 / 141 | 351 | 7.9–78.7 mil |
+| [Enclosure Controller](https://github.com/Prateek-elec/enclosure-climate-controller-pcb) | 2 | 90 × 150 mm | 105 (26 / 79) | 116 / 116 | 94 | 9.8–59.1 mil |
 | [Power Driver Interface](https://github.com/Prateek-elec/power-driver-interface-pcb) | 4 | ≈ 471 × 172 mm | 649 (649 / 0) | 406 / 406 | 652 | 11.8–118.1 mil |
-| [Wireless Audio Receiver](boards/wireless-audio-receiver-oled/) | 4 | ≈ 47 × 92 mm | 134 (108 / 26) | 92 / 92 | 80 | 3.9–39.4 mil |
-| [AV Audio Mixer Amplifier](boards/av-audio-mixer-amplifier/) | 4 | 228 × 185 mm | 344 (340 / 4) | 232 / 232 | 363 | 3.9–39.4 mil |
+| [Wireless Audio Receiver](https://github.com/Prateek-elec/wireless-audio-receiver-oled-pcb) | 4 | ≈ 47 × 92 mm | 134 (108 / 26) | 92 / 92 | 80 | 3.9–39.4 mil |
+| [AV Audio Mixer Amplifier](https://github.com/Prateek-elec/av-audio-mixer-amplifier-pcb) | 4 | 228 × 185 mm | 344 (340 / 4) | 232 / 232 | 363 | 3.9–39.4 mil |
 | [Wireless Mic Receiver Mixer](https://github.com/Prateek-elec/wireless-mic-receiver-mixer-pcb) | 2 | 220 × 160 mm | 356 (356 / 0) | 232 / 232 | 1,037 | 3.9–50 mil |
-| [AV Connector Breakout](boards/av-connector-breakout/) | 2 | ≈ 90 × 62 mm | 8 (8 / 0) | 27 / 27 | 0 | 11.8 mil |
-| [Isolated Digital Output Module](boards/isolated-digital-output-module/) | 2 | ≈ 84 × 120 mm | 62 (60 / 2) | 79 / 79 | 109 | 3.9–39.4 mil |
-| [RS-485 Temp & Humidity Display](boards/rs485-temp-humidity-display/) | 2 | ≈ 79 × 89 mm | 74 (69 / 5) | 61 / 61 | 102 | 3.9–19.7 mil |
-| [Isolated Digital Input Module](boards/isolated-digital-input-module/) | 4 | 97 × 164 mm | 108 (106 / 2) | 118 / 118 | 201 | 3.9–39.4 mil |
-| [USB MCU Programmer](boards/usb-mcu-programmer/) | 2 | 132 × 63 mm | 95 (94 / 1) | 78 / 79 | 152 | 7.9–39.4 mil |
-| [Compact USB Programmer](boards/compact-usb-programmer/) | 4 | ≈ 62 × 30 mm | 104 (103 / 1) | 97 / 97 | 198 | 3.9–19.7 mil |
-| [CAN Bus I/O Controller](boards/can-bus-io-controller/) | 4 | ≈ 90 × 114 mm | 160 (99 / 61) | 161 / 161 | 237 | 3.9–39.4 mil |
+| [AV Connector Breakout](https://github.com/Prateek-elec/av-connector-breakout-pcb) | 2 | ≈ 90 × 62 mm | 8 (8 / 0) | 27 / 27 | 0 | 11.8 mil |
+| [Isolated Digital Output Module](https://github.com/Prateek-elec/isolated-digital-output-module-pcb) | 2 | ≈ 84 × 120 mm | 62 (60 / 2) | 79 / 79 | 109 | 3.9–39.4 mil |
+| [RS-485 Temp & Humidity Display](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb) | 2 | ≈ 79 × 89 mm | 74 (69 / 5) | 61 / 61 | 102 | 3.9–19.7 mil |
+| [Isolated Digital Input Module](https://github.com/Prateek-elec/isolated-digital-input-module-pcb) | 4 | 97 × 164 mm | 108 (106 / 2) | 118 / 118 | 201 | 3.9–39.4 mil |
+| [USB MCU Programmer](https://github.com/Prateek-elec/usb-mcu-programmer-pcb) | 2 | 132 × 63 mm | 95 (94 / 1) | 78 / 79 | 152 | 7.9–39.4 mil |
+| [Compact USB Programmer](https://github.com/Prateek-elec/compact-usb-programmer-pcb) | 4 | ≈ 62 × 30 mm | 104 (103 / 1) | 97 / 97 | 198 | 3.9–19.7 mil |
+| [CAN Bus I/O Controller](https://github.com/Prateek-elec/can-bus-io-controller-pcb) | 4 | ≈ 90 × 114 mm | 160 (99 / 61) | 161 / 161 | 237 | 3.9–39.4 mil |
 | [16-Channel Thermocouple Logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) | 4 | ≈ 318 × 148 mm | 383 (373 / 10) | 286 / 286 | 496 | 3.9–39.4 mil |
 
 Sizes marked ≈ are measured from the copper, because those boards had no final outline drawn.
@@ -109,7 +109,7 @@ Sizes marked ≈ are measured from the copper, because those boards had no final
 
 ### Pulse Acquisition Controller (2L)
 
-**[Full write-up →](boards/pulse-acquisition-controller-2-layer/)**
+**[Full write-up →](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb)**
 
 <img src="boards/pulse-acquisition-controller-2-layer/layout_all.png" alt="Pulse Acquisition Controller (2L) all layers" width="100%"/>
 
@@ -126,7 +126,7 @@ The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2
 
 ### 4-Channel Precision ADC
 
-**[Full write-up →](boards/4ch-precision-adc-daq/)**
+**[Full write-up →](https://github.com/Prateek-elec/4ch-precision-adc-daq-pcb)**
 
 <img src="boards/4ch-precision-adc-daq/screenshot_all.png" alt="4-Channel Precision ADC all layers" width="100%"/>
 
@@ -143,7 +143,7 @@ The same circuit as the 4-layer pulse-acquisition controller, re-laid out on **2
 
 ### Enclosure Controller
 
-**[Full write-up →](boards/enclosure-climate-controller/)**
+**[Full write-up →](https://github.com/Prateek-elec/enclosure-climate-controller-pcb)**
 
 <img src="boards/enclosure-climate-controller/screenshot_all.png" alt="Enclosure Controller all layers" width="100%"/>
 
@@ -177,7 +177,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 ### Wireless Audio Receiver
 
-**[Full write-up →](boards/wireless-audio-receiver-oled/)**
+**[Full write-up →](https://github.com/Prateek-elec/wireless-audio-receiver-oled-pcb)**
 
 <img src="boards/wireless-audio-receiver-oled/screenshot_all.png" alt="Wireless Audio Receiver all layers" width="100%"/>
 
@@ -194,7 +194,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 ### AV Audio Mixer Amplifier
 
-**[Full write-up →](boards/av-audio-mixer-amplifier/)**
+**[Full write-up →](https://github.com/Prateek-elec/av-audio-mixer-amplifier-pcb)**
 
 <img src="boards/av-audio-mixer-amplifier/screenshot_all.png" alt="AV Audio Mixer Amplifier all layers" width="100%"/>
 
@@ -228,7 +228,7 @@ The biggest: 649 parts and 406 nets on 4 layers, a long board with heavy power r
 
 ### AV Connector Breakout
 
-**[Full write-up →](boards/av-connector-breakout/)**
+**[Full write-up →](https://github.com/Prateek-elec/av-connector-breakout-pcb)**
 
 <img src="boards/av-connector-breakout/screenshot_all.png" alt="AV Connector Breakout all layers" width="100%"/>
 
@@ -245,7 +245,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 ### Isolated Digital Output Module
 
-**[Full write-up →](boards/isolated-digital-output-module/)**
+**[Full write-up →](https://github.com/Prateek-elec/isolated-digital-output-module-pcb)**
 
 <img src="boards/isolated-digital-output-module/screenshot_all.png" alt="Isolated Digital Output Module all layers" width="100%"/>
 
@@ -262,7 +262,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 ### RS-485 Temp & Humidity Display
 
-**[Full write-up →](boards/rs485-temp-humidity-display/)**
+**[Full write-up →](https://github.com/Prateek-elec/rs485-temp-humidity-display-pcb)**
 
 <img src="boards/rs485-temp-humidity-display/screenshot_all.png" alt="RS-485 Temp & Humidity Display all layers" width="100%"/>
 
@@ -279,7 +279,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 ### Isolated Digital Input Module
 
-**[Full write-up →](boards/isolated-digital-input-module/)**
+**[Full write-up →](https://github.com/Prateek-elec/isolated-digital-input-module-pcb)**
 
 <img src="boards/isolated-digital-input-module/screenshot_all.png" alt="Isolated Digital Input Module all layers" width="100%"/>
 
@@ -296,7 +296,7 @@ Small 2-layer connector / breakout board. **2 layers · ≈ 90 × 62 mm · 8 par
 
 ### USB MCU Programmer
 
-**[Full write-up →](boards/usb-mcu-programmer/)**
+**[Full write-up →](https://github.com/Prateek-elec/usb-mcu-programmer-pcb)**
 
 <img src="boards/usb-mcu-programmer/screenshot_all.png" alt="USB MCU Programmer all layers" width="100%"/>
 
@@ -313,7 +313,7 @@ Long 2-layer board, 132 × 63 mm. **2 layers · 132 × 63 mm · 95 parts · 152 
 
 ### Compact USB Programmer
 
-**[Full write-up →](boards/compact-usb-programmer/)**
+**[Full write-up →](https://github.com/Prateek-elec/compact-usb-programmer-pcb)**
 
 <img src="boards/compact-usb-programmer/screenshot_all.png" alt="Compact USB Programmer all layers" width="100%"/>
 
@@ -330,7 +330,7 @@ Compact 4-layer board, 62 × 30 mm, 104 parts. **4 layers · ≈ 62 × 30 mm · 
 
 ### CAN Bus I/O Controller
 
-**[Full write-up →](boards/can-bus-io-controller/)**
+**[Full write-up →](https://github.com/Prateek-elec/can-bus-io-controller-pcb)**
 
 <img src="boards/can-bus-io-controller/screenshot_all.png" alt="CAN Bus I/O Controller all layers" width="100%"/>
 
