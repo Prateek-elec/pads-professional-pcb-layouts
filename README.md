@@ -423,8 +423,8 @@ If you were looking for any of these, you are in the right place: **PADS Profess
 
 Stars help other engineers find it. Questions or ideas? Open an [issue](https://github.com/Prateek-elec/pads-professional-pcb-layouts/issues).
 
-[![GitHub stars](https://img.shields.io/github/stars/Prateek-elec/pads-professional-pcb-layouts?style=social)](https://github.com/Prateek-elec/pads-professional-pcb-layouts/stargazers)
-[![Share on X](https://img.shields.io/badge/Share-on%20X-000000?style=flat-square&logo=x)](https://twitter.com/intent/tweet?text=Check%20out%20pads-professional-pcb-layouts%20by%20%40Prateek-elec%20on%20GitHub%20&url=https%3A//github.com/Prateek-elec/pads-professional-pcb-layouts)
+[![GitHub stars](https://img.shields.io/github/stars/Prateek-elec/pads-professional-pcb-layouts?style=social)](https://github.com/Prateek-elec/pads-professional-pcb-layouts)
+[![Share on X](https://img.shields.io/badge/Share-on%20X-000000?style=flat-square&logo=x)](https://twitter.com/intent/tweet?text=Check%20out%20pads-professional-pcb-layouts%20by%20Prateek%20Sarkar%20on%20GitHub%20&url=https%3A//github.com/Prateek-elec/pads-professional-pcb-layouts)
 [![Share on LinkedIn](https://img.shields.io/badge/Share-on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A//github.com/Prateek-elec/pads-professional-pcb-layouts)
 
 Designed by Prateek Sarkar, freelance PCB designer · [More projects](https://github.com/Prateek-elec)
